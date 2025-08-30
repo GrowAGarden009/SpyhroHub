@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GrowAGarden009/GagScript0/refs/heads/main/GrowAGardenScript"))()
